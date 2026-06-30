@@ -1,0 +1,6 @@
+{
+  "name": "Zenwebora",
+  "description": "Professional high-performance lander for Zenwebora Web Development Agency, featuring floating background animations and structured sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
